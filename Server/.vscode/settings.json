@@ -1,0 +1,8 @@
+{
+    "sonarlint.pathToCompileCommands": "${workspaceFolder}/testes/compile_commands.json",
+    "files.associations": {
+        "map": "cpp",
+        "string": "cpp",
+        "iostream": "cpp"
+    }
+}

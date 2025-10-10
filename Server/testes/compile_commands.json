@@ -1,0 +1,52 @@
+[
+  {
+    "arguments": [
+      "/usr/bin/g++",
+      "-Wall",
+      "-g",
+      "-std=c++11",
+      "-I../include",
+      "-c",
+      "-o",
+      "../build/obj/main_server.o",
+      "main_server.cpp"
+    ],
+    "directory": "/home/paulodahsilva/chat_archives/Server/testes",
+    "file": "/home/paulodahsilva/chat_archives/Server/testes/main_server.cpp",
+    "output": "/home/paulodahsilva/chat_archives/Server/build/obj/main_server.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/g++",
+      "-c",
+      "-Wall",
+      "-g",
+      "-std=c++11",
+      "-I../include",
+      "../build/obj/main_server.o",
+      "-o",
+      "../build/bin/server_app",
+      "../src/Forca.cpp"
+    ],
+    "directory": "/home/paulodahsilva/chat_archives/Server/testes",
+    "file": "/home/paulodahsilva/chat_archives/Server/src/Forca.cpp",
+    "output": "/home/paulodahsilva/chat_archives/Server/build/bin/server_app"
+  },
+  {
+    "arguments": [
+      "/usr/bin/g++",
+      "-c",
+      "-Wall",
+      "-g",
+      "-std=c++11",
+      "-I../include",
+      "../build/obj/main_server.o",
+      "-o",
+      "../build/bin/server_app",
+      "../src/Server.cpp"
+    ],
+    "directory": "/home/paulodahsilva/chat_archives/Server/testes",
+    "file": "/home/paulodahsilva/chat_archives/Server/src/Server.cpp",
+    "output": "/home/paulodahsilva/chat_archives/Server/build/bin/server_app"
+  }
+]

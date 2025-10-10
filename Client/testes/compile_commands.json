@@ -1,0 +1,35 @@
+[
+  {
+    "arguments": [
+      "/usr/bin/g++",
+      "-Wall",
+      "-g",
+      "-std=c++11",
+      "-I../include",
+      "-c",
+      "-o",
+      "../build/obj/main_cli.o",
+      "main_cli.cpp"
+    ],
+    "directory": "/home/paulodahsilva/chat_archives/Client/testes",
+    "file": "/home/paulodahsilva/chat_archives/Client/testes/main_cli.cpp",
+    "output": "/home/paulodahsilva/chat_archives/Client/build/obj/main_cli.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/g++",
+      "-c",
+      "-Wall",
+      "-g",
+      "-std=c++11",
+      "-I../include",
+      "../build/obj/main_cli.o",
+      "-o",
+      "../build/bin/client_app",
+      "../src/Client.cpp"
+    ],
+    "directory": "/home/paulodahsilva/chat_archives/Client/testes",
+    "file": "/home/paulodahsilva/chat_archives/Client/src/Client.cpp",
+    "output": "/home/paulodahsilva/chat_archives/Client/build/bin/client_app"
+  }
+]
